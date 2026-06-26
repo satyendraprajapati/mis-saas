@@ -46,6 +46,12 @@ export default function Navbar() {
           >
             Get Started
           </Link>
+          <Link
+            to="/history"
+            className="text-gray-500 hover:text-gray-800 text-sm transition-colors"
+          >
+            History
+          </Link>
         </div>
       </div>
     </nav>

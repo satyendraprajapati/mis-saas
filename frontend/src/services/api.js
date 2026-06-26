@@ -16,8 +16,14 @@ export const uploadFile = async (file) => {
   return response.data;
 };
 
-// Reports list fetch karo
+// Saari reports fetch karo
 export const getReports = async () => {
   const response = await api.get("/reports/");
+  return response.data;
+};
+
+// Single report fetch karo
+export const getReport = async (id) => {
+  const response = await api.get(`/reports/${id}`);
   return response.data;
 };

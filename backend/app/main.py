@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routes import upload
+from app.routes import upload, reports          # ← reports add kiya
 
 app = FastAPI(
     title="MIS SaaS API",
@@ -17,6 +17,7 @@ app.add_middleware(
 )
 
 app.include_router(upload.router)
+app.include_router(reports.router)              # ← yeh line add karo
 
 @app.get("/")
 def health_check():
