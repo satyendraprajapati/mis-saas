@@ -42,4 +42,19 @@ npm run dev
 
 ## Project Structure
 
-See /docs/architecture.md for detailed structure explanation.
+```text
+mis-saas/
+├── backend/
+│   ├── app/
+│   │   ├── routes/      # upload and reports endpoints
+│   │   ├── services/    # Excel/CSV file parser
+│   │   ├── models/      # user and upload models
+│   │   └── main.py      # FastAPI entry point
+│   └── tests/
+├── frontend/            # React + Vite + Tailwind app
+└── docker-compose.yml
+```
+
+## Status
+
+Early full-stack prototype. Development continued in [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01).
